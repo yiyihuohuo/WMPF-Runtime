@@ -27,7 +27,7 @@ Windows 与 Linux 运行库不可混用；该版本经过 SHA-256 校验，其�
 
 ## 校验与下载
 
-大体积二进制文件（Windows 的 `runtime/flue.dll` 与 `linux/` 下全部文件）通过 Git LFS 存储，克隆前请先安装 LFS：
+超过 GitHub 单文件 100 MB 限制的两个大文件（Windows 的 `runtime/flue.dll` 与 Linux 的 `linux/runtime/WeChatAppEx`）使用 Git LFS 存储，其余文件均为普通 Git 文件；克隆含 LFS 文件时需先安装 LFS：
 
 ```sh
 git lfs install

@@ -1,2 +1,2 @@
 runtime/flue.dll filter=lfs diff=lfs merge=lfs -text
-linux/** filter=lfs diff=lfs merge=lfs -text
+linux/runtime/WeChatAppEx filter=lfs diff=lfs merge=lfs -text
